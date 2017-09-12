@@ -10,3 +10,7 @@
 * [Design Patterns - sourcemaking.com](https://sourcemaking.com/design_patterns) - Patrones de diseño
 
 * [Design Patterns implemented in Java](http://java-design-patterns.com)
+
+# Exámenes ejemplo
+
+* Primer parcial: [Design Patterns implemented in Java](https://github.com/migsalazar/DOO201706/blob/master/assets/docs/1st.docx)
