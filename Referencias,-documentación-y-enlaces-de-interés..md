@@ -13,4 +13,4 @@
 
 # Exámenes ejemplo
 
-* Primer parcial: [Design Patterns implemented in Java](https://github.com/migsalazar/DOO201706/blob/master/assets/docs/1st.docx)
+* [Primer parcial](https://github.com/migsalazar/DOO201706/blob/master/assets/docs/1st.docx)
