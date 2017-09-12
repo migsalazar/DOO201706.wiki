@@ -13,4 +13,4 @@
 
 # Exámenes ejemplo
 
-* [Primer parcial](https://github.com/migsalazar/DOO201706/blob/master/assets/docs/1st.docx)
+* [Primer parcial](https://github.com/migsalazar/DOO201706/raw/master/assets/docs/1st.docx)
