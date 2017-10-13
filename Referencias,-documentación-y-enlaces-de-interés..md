@@ -7,16 +7,18 @@
 
 * [UML Doc -  v2.5](http://www.omg.org/spec/UML/2.5/)
 
-# Artículos
+# Artículos y Ejemplos
 
 * [Design Patterns - sourcemaking.com](https://sourcemaking.com/design_patterns) - Patrones de diseño
 
 * [Design Patterns implemented in Java](http://java-design-patterns.com)
 
-# Tutoriales, Cursos y Ejemplos
-
 * [Design patterns implemented in Java](https://github.com/iluwatar/java-design-patterns) by [iluwatar](https://github.com/iluwatar)
+
+# Tutoriales y Cursos
+
 * [SQL Excercises](http://www.sql-ex.com/)
+
 * [SQLBolt](https://sqlbolt.com/)
 
 # Exámenes ejemplo
