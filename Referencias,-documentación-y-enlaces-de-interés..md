@@ -5,11 +5,17 @@
 
 * [Mozilla Developer Network](https://developer.mozilla.org/) - Recursos en MDN para desarrolladores web.
 
+* [UML Doc -  v2.5](http://www.omg.org/spec/UML/2.5/)
+
 # Artículos
 
 * [Design Patterns - sourcemaking.com](https://sourcemaking.com/design_patterns) - Patrones de diseño
 
 * [Design Patterns implemented in Java](http://java-design-patterns.com)
+
+# Tutoriales y Cursos
+
+* [SQL Excercises](http://www.sql-ex.com/)
 
 # Exámenes ejemplo
 
