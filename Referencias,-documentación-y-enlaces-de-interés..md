@@ -13,8 +13,9 @@
 
 * [Design Patterns implemented in Java](http://java-design-patterns.com)
 
-# Tutoriales y Cursos
+# Tutoriales, Cursos y Ejemplos
 
+* [Design patterns implemented in Java](https://github.com/iluwatar/java-design-patterns) by [iluwatar](https://github.com/iluwatar)
 * [SQL Excercises](http://www.sql-ex.com/)
 * [SQLBolt](https://sqlbolt.com/)
 
