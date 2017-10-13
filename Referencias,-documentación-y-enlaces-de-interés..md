@@ -16,6 +16,7 @@
 # Tutoriales y Cursos
 
 * [SQL Excercises](http://www.sql-ex.com/)
+* [SQLBolt](https://sqlbolt.com/)
 
 # Exámenes ejemplo
 
