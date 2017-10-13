@@ -11,7 +11,7 @@
 
 * [Design Patterns - sourcemaking.com](https://sourcemaking.com/design_patterns) - Patrones de diseño
 
-* [Design Patterns implemented in Java](http://java-design-patterns.com)
+* [Design Patterns implemented in Java](http://java-design-patterns.com) by [markusmo3](https://github.com/markusmo3)
 
 * [Design patterns implemented in Java](https://github.com/iluwatar/java-design-patterns) by [iluwatar](https://github.com/iluwatar)
 
