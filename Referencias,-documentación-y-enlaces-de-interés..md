@@ -20,8 +20,3 @@
 * [SQL Excercises](http://www.sql-ex.com/)
 
 * [SQLBolt](https://sqlbolt.com/)
-
-# Exámenes ejemplo
-
-* [Primero](https://github.com/migsalazar/DOO201706/raw/master/assets/docs/1st.docx)
-* [Segundo](https://github.com/migsalazar/DOO201706/raw/master/assets/docs/2nd.docx)
